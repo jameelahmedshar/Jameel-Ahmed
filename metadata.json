@@ -1,0 +1,6 @@
+{
+  "name": "StudySnap Studio",
+  "description": "Turn textbook photos or study topics into structured study notes, interactive MCQ quizzes, and printable test papers with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

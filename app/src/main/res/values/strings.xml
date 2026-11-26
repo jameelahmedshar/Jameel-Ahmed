@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">StudySnap Studio</string>
+    <string name="brand_badge_credit">Made by Jameel Shar</string>
+    <string name="footer_credit">Made by Jameel Shar</string>
+    <string name="pdf_page_credit">Generated with StudySnap Studio • Made by Jameel Shar</string>
+
+    <string name="studio_tagline">Turn textbook pages or topics into notes, quizzes &amp; test papers</string>
+    <string name="firebase_notice_title">Sample Output Preview</string>
+    <string name="firebase_notice_body">Live Gemini AI features require Firebase. Showing clearly labeled sample study content.</string>
+
+    <string name="input_section_title">Study Material</string>
+    <string name="input_topic_label">Topic or pasted text</string>
+    <string name="input_topic_placeholder">Type a chapter topic, paste lecture notes, or attach a textbook page below…</string>
+    <string name="input_quick_topics_label">Quick examples</string>
+    <string name="input_image_section_label">Textbook Page Image (Optional)</string>
+    <string name="action_pick_gallery">Gallery</string>
+    <string name="action_snap_camera">Camera</string>
+    <string name="action_remove_image">Remove image</string>
+    <string name="attached_image_label">Textbook page attached</string>
+    <string name="attached_image_cd">Attached textbook page preview</string>
+
+    <string name="dropdown_grade_label">Grade / Level</string>
+    <string name="dropdown_mode_label">Output Mode</string>
+    <string name="action_generate">Generate</string>
+    <string name="action_generating">Generating…</string>
+    <string name="action_copy_text">Copy Text</string>
+    <string name="action_clear_start_over">Clear / Start Over</string>
+    <string name="action_try_again">Try Again</string>
+
+    <string name="empty_state_title">Your Study Desk Awaits</string>
+    <string name="empty_state_subtitle">Enter a topic, paste notes, or snap a textbook page to generate structured notes, an interactive MCQ quiz, or a printable test paper.</string>
+    <string name="empty_state_illustration_cd">Academic study desk illustration</string>
+    <string name="loading_title">Crafting Your Study Pack</string>
+    <string name="loading_subtitle">Organizing key concepts, explanations, and practice items…</string>
+
+    <string name="notes_key_concepts">Key Concepts</string>
+    <string name="notes_definitions">Important Definitions</string>
+    <string name="notes_review_questions">Short-Answer Review Questions</string>
+    <string name="notes_show_hint">Show sample hint</string>
+    <string name="notes_hide_hint">Hide sample hint</string>
+
+    <string name="quiz_question_progress">Question %1$d of %2$d</string>
+    <string name="quiz_score_badge">Score: %1$d/%2$d</string>
+    <string name="quiz_correct_label">Correct!</string>
+    <string name="quiz_incorrect_label">Not quite right</string>
+    <string name="quiz_explanation_label">Explanation</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_previous_question">Previous</string>
+    <string name="quiz_view_score">View Final Score</string>
+    <string name="quiz_complete_title">Quiz Complete</string>
+    <string name="quiz_final_score_summary">You scored %1$d out of %2$d (%3$d%%)</string>
+    <string name="quiz_retry_button">Retry Quiz</string>
+    <string name="quiz_review_answers">Answer Breakdown</string>
+
+    <string name="paper_show_answer_key">Show Answer Key</string>
+    <string name="paper_print_save_pdf">Print / Save as PDF</string>
+    <string name="paper_share_pdf">Share PDF</string>
+    <string name="paper_section_a">Section A — Multiple-Choice Questions</string>
+    <string name="paper_section_b">Section B — Short-Answer Questions</string>
+    <string name="paper_section_c">Section C — Long Question</string>
+    <string name="paper_answer_key_title">Answer Key &amp; Marking Guide</string>
+
+    <string name="snackbar_copied">Copied to clipboard</string>
+    <string name="snackbar_cleared">Cleared study desk</string>
+    <string name="snackbar_input_required">Please enter a topic or attach a textbook page image first.</string>
+    <string name="snackbar_camera_permission_denied">Camera permission is needed to snap a textbook page.</string>
+    <string name="snackbar_camera_unavailable">Unable to launch camera on this device.</string>
+    <string name="snackbar_pdf_error">Could not export PDF. Please try again.</string>
+    <string name="snackbar_print_started">Opening Print / Save as PDF dialog…</string>
+    <string name="snackbar_share_pdf_chooser">Share Test Paper PDF</string>
+</resources>
